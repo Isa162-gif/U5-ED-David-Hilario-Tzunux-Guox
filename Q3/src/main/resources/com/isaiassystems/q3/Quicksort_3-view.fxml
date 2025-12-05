@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx/8"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.isaiassystems.q3.controller.Quicksort_3Controller"
+      spacing="12" alignment="CENTER">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Random Quicksort with Pivot Log"/>
+
+    <Button text="Generate &amp; Sort (Quicksort 3)" onAction="#onSort"/>
+
+    <Label text="Original numbers:"/>
+    <TextArea fx:id="originalArea" prefRowCount="3" prefWidth="300"/>
+
+    <Label text="Sorted numbers:"/>
+    <TextArea fx:id="sortedArea" prefRowCount="3" prefWidth="300"/>
+
+    <Label text="Pivots used:"/>
+    <TextArea fx:id="pivotArea" prefRowCount="5" prefWidth="300"/>
+
+</VBox>

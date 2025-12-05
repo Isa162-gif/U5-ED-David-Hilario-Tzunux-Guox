@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx/8"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.isaiassystems.s2.controller.ShellSort_2Controller"
+      spacing="12" alignment="CENTER">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <!-- EN: Label for decimal number input -->
+    <!-- ES: Etiqueta para ingresar números decimales -->
+    <Label text="Enter decimal numbers separated by commas:"/>
+
+    <!-- EN: User input area for decimals -->
+    <!-- ES: Área de entrada para decimales -->
+    <TextArea fx:id="inputArea" prefRowCount="3" prefWidth="300"/>
+
+    <Button text="Sort Decimals (ShellSort 2)" onAction="#onSort"/>
+
+    <Label text="Sorted decimals:"/>
+    <TextArea fx:id="outputArea" prefRowCount="3" prefWidth="300"/>
+
+</VBox>

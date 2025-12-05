@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx/8"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.isaiassystems.mezn3.controller.MezclaNatural_3Controller"
+      spacing="12" alignment="CENTER">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Enter numbers separated by commas:"/>
+    <TextArea fx:id="inputArea" prefRowCount="3" prefWidth="330"/>
+
+    <Button text="Process (Mezcla Natural 3)" onAction="#onProcess"/>
+
+    <Label text="Runs detected:"/>
+    <TextArea fx:id="runsArea" prefRowCount="5" prefWidth="330"/>
+
+    <Label text="Final sorted result:"/>
+    <TextArea fx:id="resultArea" prefRowCount="3" prefWidth="330"/>
+
+</VBox>

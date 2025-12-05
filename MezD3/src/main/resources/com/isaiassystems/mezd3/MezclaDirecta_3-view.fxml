@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx/8"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.isaiassystems.mezd3.controller.MezclaDirecta_3Controller"
+      spacing="12" alignment="CENTER">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Enter numbers separated by commas:"/>
+    <TextArea fx:id="inputArea" prefRowCount="3" prefWidth="330"/>
+
+    <Button text="Analyze (Mezcla Directa 3)" onAction="#onAnalyze"/>
+
+    <Label text="Divisions:"/>
+    <TextArea fx:id="logArea" prefRowCount="5" prefWidth="330"/>
+
+    <Label text="Sorted result:"/>
+    <TextArea fx:id="resultArea" prefRowCount="3" prefWidth="330"/>
+
+</VBox>

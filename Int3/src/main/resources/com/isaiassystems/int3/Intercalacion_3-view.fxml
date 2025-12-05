@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx/8"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.isaiassystems.int3.controller.Intercalacion_3Controller"
+      spacing="12" alignment="CENTER">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Intercalación with Random Arrays"/>
+
+    <Button text="Generate &amp; Intercalate (Intercalación 3)" onAction="#onGenerate"/>
+
+    <Label text="Array A (original):"/>
+    <TextArea fx:id="originalA" prefRowCount="2" prefWidth="330"/>
+
+    <Label text="Array B (original):"/>
+    <TextArea fx:id="originalB" prefRowCount="2" prefWidth="330"/>
+
+    <Label text="Array A (sorted):"/>
+    <TextArea fx:id="sortedA" prefRowCount="2" prefWidth="330"/>
+
+    <Label text="Array B (sorted):"/>
+    <TextArea fx:id="sortedB" prefRowCount="2" prefWidth="330"/>
+
+    <Label text="Intercalated result:"/>
+    <TextArea fx:id="resultArea" prefRowCount="3" prefWidth="330"/>
+
+</VBox>
